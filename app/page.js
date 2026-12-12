@@ -118,11 +118,12 @@ export default async function Home() {
       </div>
 
       <footer className="kaki">
-        <span>
-          Dibuat oleh {NAMA_MAHASISWA}, NIM {NIM}
-        </span>
-        <span>Tugas Cloud Computing, di-deploy di Vercel</span>
-      </footer>
+  <span>
+    Dibuat oleh {NAMA_MAHASISWA}, NIM {NIM}
+  </span>
+  <span>Tugas Cloud Computing, di-deploy di Vercel</span>
+  <span>Preview Deployment - Branch fitur-footer</span>
+</footer>
     </main>
   );
 }
